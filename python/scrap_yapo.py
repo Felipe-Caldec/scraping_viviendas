@@ -41,11 +41,10 @@ for pagina in range(1,10):
             ubicacion = None
 
         try:
-            descripcion = card.find_element(By.XPATH, ".//ul[contains(@class, 'tile__details')]//li[1]").text
+            descripcion = card.find_element(By.XPATH, ".//ul[contains(@class, 'tile__details')]").text
         except:
             descripcion = None
 
-        # PROBAR
         try:
             titulo = card.find_element(By.XPATH, ".//span[contains(@class, 'tile__title')]").text
         except:
